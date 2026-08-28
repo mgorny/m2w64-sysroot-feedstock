@@ -28,6 +28,7 @@ source .scripts/logging_utils.sh
 # DON'T do set -x, because it results in double echo-ing pipeline commands
 # and that might end up inserting extraneous quotation marks in output variables
 set -e
+set -x
 
 # mangle_homebrew hides zstd on GHA macos 15 runners, so use conda-forge tools
 if [[ -d ${MINIFORGE_HOME} ]]; then
