@@ -10,6 +10,8 @@ pushd mingw-w64-headers
   touch include/windows.*.h include/wincrypt.h include/prsht.h
 popd
 
+exit 1
+
 ./configure \
   --host=${HOST} \
   --disable-lib32 \
